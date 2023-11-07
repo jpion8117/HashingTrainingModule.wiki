@@ -5,5 +5,5 @@ Although there are many other applications for hashing such as audio, video, ima
 
 ![image](https://github.com/jpion8117/HashingTrainingModule/assets/70116354/ac288c7c-5140-4951-86e6-e9f406c1ccdc)
 
-
+> > > > > > > Photo Credit: [Shiksha.com](https://www.shiksha.com/online-courses/articles/cryptographic-hash-functions-in-blockchain/)
 
